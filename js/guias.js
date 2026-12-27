@@ -8,8 +8,8 @@
 const guiasTextos = {
   titulo: ['Guías de instalación', 'Setup guides'],
   aviso: [
-    'Los instaladores aún no están publicados. Estas guías explican cómo será la instalación.',
-    'Installers are not published yet. These guides explain how setup will work.'
+    'ODM ya se puede descargar. Los instaladores de Orion Asistente y Orion Launcher aún no están publicados; sus guías explican cómo será la instalación.',
+    'ODM is available for download. The Orion Asistente and Orion Launcher installers are not published yet; their guides explain how setup will work.'
   ],
   comoInstalar: ['Cómo instalar', 'How to install'],
   tenEnCuenta: ['Ten en cuenta', 'Good to know']
@@ -63,16 +63,17 @@ const guias = [
       'You need a Windows computer.'
     ],
     pasos: [
-      ['Abre el instalador y sigue los pasos. Pesa unos 2 MB.', 'Open the installer and follow the steps. It is about 2 MB.'],
+      ['Descarga el instalador desde esta página, ábrelo y sigue los pasos. Pesa unos 2 MB.', 'Download the installer from this page, open it and follow the steps. It is about 2 MB.'],
+      ['Si Windows muestra «Windows protegió su PC», pulsa «Más información» y luego «Ejecutar de todas formas».', 'If Windows shows “Windows protected your PC”, click “More info” and then “Run anyway”.'],
       ['Abre ODM, pega la dirección de un archivo arriba y empieza la descarga.', 'Open ODM, paste a file address at the top and start the download.'],
       ['Si quieres, elige en los ajustes la carpeta de destino y activa «Ordenar por tipo».', 'If you like, pick the destination folder in settings and turn on “Ordenar por tipo”.'],
-      ['Para la extensión del navegador: abre edge://extensions o chrome://extensions, activa «Modo de desarrollador», pulsa «Cargar descomprimida» y elige la carpeta de la extensión.', 'For the browser extension: open edge://extensions or chrome://extensions, turn on “Developer mode”, click “Load unpacked” and choose the extension folder.']
+      ['Para la extensión del navegador: <a href="descargas/odm-extension-0.8.2.zip" download>descarga la extensión</a> y descomprímela en una carpeta que no vayas a borrar. Abre edge://extensions o chrome://extensions, activa «Modo de desarrollador», pulsa «Cargar descomprimida» y elige esa carpeta.', 'For the browser extension: <a href="descargas/odm-extension-0.8.2.zip" download>download the extension</a> and unzip it into a folder you will not delete. Open edge://extensions or chrome://extensions, turn on “Developer mode”, click “Load unpacked” and choose that folder.']
     ],
     notas: [
-      ['El instalador todavía no lleva firma digital, así que Windows puede mostrar una advertencia al abrirlo.', 'The installer is not digitally signed yet, so Windows may show a warning when you open it.'],
-      ['El instalador no incluye la extensión: va en una carpeta aparte. Todavía no está en las tiendas de Edge ni de Chrome.', 'The installer does not include the extension: it comes in a separate folder. It is not in the Edge or Chrome stores yet.'],
+      ['El instalador todavía no lleva firma digital; por eso Windows muestra esa advertencia. Puedes comprobar el archivo con la huella SHA-256 que aparece junto a la descarga.', 'The installer is not digitally signed yet; that is why Windows shows that warning. You can check the file against the SHA-256 fingerprint shown next to the download.'],
+      ['El instalador no incluye la extensión: se descarga aparte. Todavía no está en las tiendas de Edge ni de Chrome.', 'The installer does not include the extension: it is a separate download. It is not in the Edge or Chrome stores yet.'],
       ['Las descargas que exigen haber iniciado sesión en una página pueden fallar en ODM.', 'Downloads that require being signed in to a website may fail in ODM.'],
-      ['Para quitarlo: Configuración de Windows → Aplicaciones → ODM → Desinstalar. Tus archivos descargados siguen en su carpeta.', 'To remove it: Windows Settings → Apps → ODM → Uninstall. Your downloaded files stay in their folder.']
+      ['Para quitarlo: Configuración de Windows → Aplicaciones → Orion Download Manager → Desinstalar. Tus archivos descargados siguen en su carpeta.', 'To remove it: Windows Settings → Apps → Orion Download Manager → Uninstall. Your downloaded files stay in their folder.']
     ]
   }
 ];

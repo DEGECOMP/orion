@@ -35,11 +35,11 @@ const versiones = {
     novedades: ['', '']
   },
   odm: {
-    version: '0.8.1',
-    archivo: '',
-    fecha: '',
-    peso: '',
-    sha256: '',
-    novedades: ['', '']
+    version: '0.8.2',
+    archivo: 'odm-0.8.2-instalador.exe',
+    fecha: '2026-12-27',
+    peso: '2 MB',
+    sha256: '8c1c7992163ae730dea10a179b41beead473b0dc81d0b094f9c3ef00cb9a6874',
+    novedades: ['Primera versión pública. Icono propio.', 'First public release. New icon.']
   }
 };

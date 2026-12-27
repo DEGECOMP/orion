@@ -114,8 +114,8 @@ const preguntas = [
   {
     pregunta: ['¿Cómo los instalo?', 'How do I install them?'],
     respuesta: [
-      'Son versiones tempranas. Los instaladores y la extensión de ODM aún no están publicados y no hay fecha confirmada. Más abajo, en «Guías de instalación», puedes ver cómo será la instalación de cada programa.',
-      'These are early versions. The installers and the ODM extension are not published yet, and no date is confirmed. Below, under the setup guides, you can see how each app will be installed.'
+      'Son versiones tempranas. ODM ya se puede descargar desde esta página, junto con su extensión. Los instaladores de Orion Asistente y Orion Launcher aún no están publicados y no hay fecha confirmada. Más abajo, en «Guías de instalación», están los pasos de cada programa.',
+      'These are early versions. ODM and its extension can already be downloaded from this page. The Orion Asistente and Orion Launcher installers are not published yet, and no date is confirmed. Below, under the setup guides, you will find the steps for each app.'
     ]
   },
   {
